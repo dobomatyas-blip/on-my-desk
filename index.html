@@ -34,7 +34,7 @@ const L=[];for(let i=-60;i<=60;i++){const o=i%5?.13:.34;L.push(`<path d="M${i*10
 document.getElementById('desk').innerHTML=defs+`<defs><linearGradient id="cv" x2="1"><stop stop-color="#efe6cf"/><stop offset=".07" stop-color="#fbf5e4"/><stop offset="1" stop-color="#f5edd8"/></linearGradient></defs>`+L.join('')+
 `<a href="midori-md.html" aria-label="Midori MD Notebook, A5"><g><path d="M7 14H156V226H12Z" fill="#042f29" opacity=".45"/>
 <rect x="4" y="8" width="148" height="210" rx="1" fill="url(#cv)"/><rect x="4" y="8" width="7.5" height="210" fill="#e4d9bd"/>${[...Array(12)].map((_,i)=>`<path d="M7.800 ${17+i*17}v9" stroke="#fffaf0" stroke-width=".9"/>`).join('')}
-<path d="M152 9v208" stroke="#cfc3a3" stroke-width=".6"/><path d="M96 218c1 5-1 7 0 12l1.500-1.600 1.500 1.600c-1-5 1-7 0-12z" fill="#b9ab88"/>
+<path d="M152 9v208" stroke="#cfc3a3" stroke-width=".6"/><path d="M96 218c1 5-1 7 0 12l1.500-1.600 1.500 1.600c-1-5 1-7 0-12z" fill="#e2762b"/>
 <path d="M118 196h22M118 200h14" stroke="#d8cdb0" stroke-width="1"/></g></a>
 <text x="78" y="4" text-anchor="middle">148 mm</text><path d="M4 2.500H62M94 2.500H152" stroke="#f3f8f2" stroke-width=".35"/>
 <a href="twsbi-eco.html" aria-label="TWSBI ECO fountain pen"><g><g transform="translate(180 208) rotate(-86)"><rect x="3" y="-3" width="137" height="13" rx="3" fill="#042f29" opacity=".4"/>${capped(FULL)}</g></g></a>
