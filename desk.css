@@ -32,6 +32,7 @@ button,input{font:inherit;color:inherit}
 .record{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:28px clamp(28px,5vw,80px)}
 .record dl div{display:grid;grid-template-columns:minmax(0,14em) 1fr;gap:16px;align-items:end;padding-top:20px}
 .record dd{border-bottom:1.5px dotted currentColor;height:1.6em}
+.told dl div{align-items:baseline;padding:16px 0;border-top:1px solid color-mix(in srgb,currentColor 28%,transparent)}.told dl div:first-child{border:0;padding-top:4px}.told dt{font-weight:600}.told dd{border:0;height:auto;max-width:36em}
 .src{margin-top:40px}.src a{display:inline-block;padding:4px 12px 4px 0}
 .next{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:28px;text-decoration:none}
 .next p{margin-top:14px;max-width:34em}.next span.go{font-weight:600;border-bottom:2px solid;padding-bottom:3px;white-space:nowrap}
